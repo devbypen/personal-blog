@@ -30,4 +30,4 @@ jobs:
           printf '%s\n' "$SSH_KEY" > ~/.ssh/archvps && chmod 600 ~/.ssh/archvps
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/archvps -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
-          git push --force "ssh://a4ide@123.16.18.117:2223/~/git/${GITHUB_REPOSITORY#*/}.git" "HEAD:refs/heads/${GITHUB_REF_NAME}"
+          git push --force "ssh://a4ide@vpn.devbypen.com:2223/~/git/${GITHUB_REPOSITORY#*/}.git" "HEAD:refs/heads/${GITHUB_REF_NAME}"
